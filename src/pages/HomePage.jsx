@@ -79,7 +79,7 @@ const HomePage = ({ onNavigate }) => (
         <p style={styles.kicker}>Maestría en Administración de Negocios</p>
         <h1 style={styles.title}>Sistema Integrado<br />de Gestión MBA</h1>
         <p style={styles.subtitle}>
-          Automatización de procesos académicos y documentación de la Comisión Académica.
+          Gestion de procesos académicos y Documentación Requerida.
         </p>
       </div>
     </div>

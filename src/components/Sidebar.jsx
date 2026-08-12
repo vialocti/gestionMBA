@@ -1,4 +1,3 @@
-import { useState } from 'react';
 
 const sidebarCss = `
 .sb-item:hover:not([data-disabled="true"]) { background: #EDE6D8 !important; }
@@ -10,10 +9,10 @@ const NAV_STRUCTURE = [
     items: [{ id: 'dashboard', label: 'Inicio' }],
   },
   {
-    group: 'Gestión Académica',
+    group: 'Procesos',
     items: [
       { id: 'acta-proyecto', label: 'Acta Proyecto' },
-      { id: 'acta-comite', label: 'Acta Comité', disabled: true },
+      { id: 'acta-comite', label: 'Acta Comité' },
     ],
   },
   {
@@ -25,7 +24,7 @@ const NAV_STRUCTURE = [
   },
   {
     group: 'Sistema',
-    items: [{ id: 'configuracion', label: 'Configuración' }],
+    items: [{ id: 'configuracion', label: 'Configuración', disabled: true }],
   },
 ];
 
@@ -207,7 +206,7 @@ function Sidebar({ page, onNavigate }) {
         <SealSVG />
         <div style={s.headerText}>
           <span style={s.headerTitle}>Sistema MBA</span>
-          <span style={s.headerSub}>Comisión Académica</span>
+          <span style={s.headerSub}>Gestion de Procesos</span>
         </div>
       </div>
 

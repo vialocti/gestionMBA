@@ -1,7 +1,7 @@
 import { useState, useRef, useCallback, useEffect } from 'react';
 import mammoth from 'mammoth';
 
-const WEBHOOK_URL_DEFAULT = 'http://localhost:5678/webhook-test/inicio-generacion-acta';
+const WEBHOOK_URL_DEFAULT = 'https://desarrolloautomatizacion.fce.uncu.edu.ar/webhook/inicio-generacion-acta';
 const MAX_SIZE = 10 * 1024 * 1024;
 
 const FORMAT_EXT = {
